@@ -71,7 +71,10 @@ add_custom_target(run COMMAND ${EXECUTABLE_OUTPUT_PATH}/main DEPENDS main)
 add_lv_options_to_main_libs()
 
 
-add_executable(main ${MAIN_SOURCES})
+add_executable(
+    main 
+    ${MAIN_SOURCES}
+)
 
 target_compile_definitions(main PRIVATE LV_CONF_INCLUDE_SIMPLE)
 target_link_libraries(main ${MAIN_LIBS})
