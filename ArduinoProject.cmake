@@ -30,7 +30,7 @@ macro(if_use_Arduino)
     )
         
     SET(UserFiles 
-        src/arduino_sketch.cpp
+        #src/arduino_sketch.cpp
     )
 
 endmacro(if_use_Arduino)

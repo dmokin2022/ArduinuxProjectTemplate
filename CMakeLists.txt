@@ -52,13 +52,12 @@ else()
 endif()
 
 if(USE_ARDUINO)
-    list(APPEND MAIN_SOURCES Arduino/main.cpp ${UserFiles} ${ArduinoFiles})
+    # list(APPEND MAIN_SOURCES Arduino/main.cpp ${UserFiles} ${ArduinoFiles})
+    list(APPEND MAIN_SOURCES ${UserFiles} ${ArduinoFiles})
     # list(APPEND MAIN_LIBS freertos_config freertos_kernel)
 else()
     # list(APPEND MAIN_SOURCES src/main.c)
 endif()
-
-
 
 
 if(NOT MSVC)
@@ -72,8 +71,9 @@ add_lv_options_to_main_libs()
 
 
 add_executable(
-    main 
+    main
     ${MAIN_SOURCES}
+    main.cpp
 )
 
 target_compile_definitions(main PRIVATE LV_CONF_INCLUDE_SIMPLE)
