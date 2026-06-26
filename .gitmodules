@@ -7,3 +7,12 @@
 [submodule "lvgl"]
 	path = lvgl
 	url = https://github.com/dmokin2022/lvgl.git
+[submodule "Libs"]
+	path = Libs
+	url = git@gitverse.ru:dimamokin/Libs.git
+[submodule "GUI_LVGL"]
+	path = GUI_LVGL
+	url = git@gitverse.ru:dimamokin/GUI_LVGL.git
+[submodule "CliMenu"]
+	path = CliMenu
+	url = git@gitverse.ru:dimamokin/CliMenu.git
